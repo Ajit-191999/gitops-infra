@@ -3,10 +3,10 @@ kind: Service
 metadata:
   name: myntra-service
 spec:
+  type: NodePort
   selector:
     app: myntra
   ports:
-    -port: 80
-    target port: 80
-    nodeport: 30008
-  type: NodePort
+    - port: 80
+      targetPort: 3000
+      nodePort: 30008
